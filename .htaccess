@@ -1,0 +1,8 @@
+# Web access blocks only - files stay on disk and usable server-side/CLI.
+# Block git metadata (downloadable repo incl. insert.php + DB password otherwise)
+RedirectMatch 404 (?i)/\.git(/|$)
+
+# Block direct web access to admin DB scripts in files/
+<FilesMatch "^DB_.*\.php$">
+    Require all denied
+</FilesMatch>

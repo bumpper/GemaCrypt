@@ -1,4 +1,5 @@
 <?php
+mysqli_report(MYSQLI_REPORT_OFF); // PHP 8.1+ throws by default; keep graceful DB-down messages
 // Create a database connection
 $servername = "localhost";
 $dbname = "gematriaDB";
